@@ -1,5 +1,7 @@
 package ListasLineares;
 
+import java.util.Arrays;
+
 public class ArrayList<T>{
     Object[] data;
     int capacity = 2;
@@ -105,5 +107,4 @@ public class ArrayList<T>{
         }
         System.out.println(" ");
     }
-
 }
